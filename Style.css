@@ -1,0 +1,435 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* backdrop-filter: blur(10px); */
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    /* background-color: #f0f8ff; */
+    overflow-x: hidden;
+    position: relative;
+    color: rgb(202, 224, 225);
+}
+
+#cover {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('./assets/MainIcons/weather-effects-composition.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: multiply;
+}
+
+
+#Dashboard {
+    /* background-color: rgb(72, 170, 203); */
+    height: 85vh;
+    width: 80vw;
+    /* margin: auto; */
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    backdrop-filter: none;
+    
+}
+
+/* -----------------------Section One ---------------------------- */
+#SectionOne {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 50%;
+    height: 100%;
+    backdrop-filter: none;
+}
+
+
+#MainLogo {
+    width: 80px;
+    height: 80px;
+    object-fit: fill;
+}
+
+img {
+    width: 30px;
+}
+
+/* Part One  */
+
+#weatherCurrent {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    /* background-color: lightpink; */
+    /* backdrop-filter: blur(5px); */
+    border: 3px solid black;
+    border-radius: 1.3rem;
+    height: 30%;
+    width: 100%;
+}
+
+/* Main Weather Div */
+.Weather {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: center;
+    width: 80%;
+
+}
+
+#date {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto 0 auto;
+}
+
+#day,#state  {
+    font-size: 1.5rem;
+}
+
+#city,
+#temprature{
+    font-size: 2.5rem;
+}
+
+#items1,
+#flls,.AtmospherDeg {
+    display: flex;
+}
+
+/* Part Two  */
+#weatherFiveDays {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    /* background-color: blueviolet; */
+    height: 70%;
+    width: 100%;
+    backdrop-filter: none;
+}
+
+
+.days {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    padding: 0.6rem;
+    border: 3px solid black;
+    border-radius: 1.3rem;
+}
+
+/* -----------------------------Section Two-------------------------------------- */
+
+#SectionTwo {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    width: 50%;
+    height: 100%;
+    /* background-color: lightgreen; */
+    backdrop-filter: none;
+}
+
+.SerchBar {
+    width: 80%;
+    /* height: 20%; */
+    display: flex;
+    justify-content: center;
+    
+    align-items: center;
+    border-bottom: 3px solid black;
+    border-radius: 1.3rem;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+
+}
+.nomain{
+    display: none;
+}
+
+#searchbox {
+    height: 35%;
+    width: 80%;
+    padding: 1.4rem;
+    border-radius: 2rem;
+    outline: none;
+    font-size: 1.5rem;
+    /* padding: 1rem; */
+    background-color: rgb(201, 209, 227);
+}
+
+#btn {
+    padding: 0.7rem;
+    border-radius: 1.2rem;
+}
+
+#AllItems {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    justify-items: center;
+    align-items: center;
+    backdrop-filter: none;
+
+}
+
+.wegites {
+    display: flex;
+    /* align-items: center;
+    justify-content: center; */
+    flex-direction: column;
+    width: 13rem;
+    height: 9rem;
+    border: 3px solid black;
+    border-radius: 1.3rem;
+    padding: 0.7rem;
+    /* overflow-y: hidden; */
+}
+.wegites p{
+    font-weight: 900;
+    font-size: 1.2rem;
+    
+}
+.middle{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    /* gap: 5px; */
+}
+.Imagefit{
+    width: 30%;
+    height: 70%;
+}
+.aline{
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    
+}
+/* -----------------------Not Found------------------------ */
+
+#NotFoundOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    z-index: 999;
+    
+}
+
+#NotFound {
+    background-color: white;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40%;
+    height: 40%;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid black;
+    border-radius: 1.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    padding: 2rem;
+}
+
+#NotFound img {
+    width: 50%;
+    height: auto;
+    margin-bottom: 1.5rem;
+}
+
+#NotFound h1 {
+    font-size: 1.5rem;
+    color: #ff4444;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+#NotFound button {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    color: white;
+    background-color: black;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#NotFound button:hover {
+    background-color: #483d8b;
+}
+
+/* ----------------------- Responsive Design ---------------------------- */
+
+/* Tablet Layout (768px to 1023px) */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    #Dashboard {
+            flex-direction: column;
+            width: 90vw;
+            height: 100vh;
+        }
+    
+        #SectionOne,
+        #SectionTwo {
+            width: 100%;
+    
+        }
+    
+        #weatherCurrent,
+        #weatherFiveDays {
+            width: 100%;
+            height: 50%;
+            flex-direction: row;
+            margin-top: 1rem;
+            gap: 0.5rem;
+        }
+    
+        .wegites {
+            width: 80%;
+            height: 10rem;
+        }
+    
+        .SerchBar {
+            position: absolute;
+            top: 0;
+            left: auto;
+            right: auto;
+            width: 60vw;
+            height: 50px;
+    
+        }
+    
+        #weatherCurrent {
+            margin-top: 55px;
+        }
+    
+        #cover {
+            height: 100vh;
+            width: 100vw;
+            justify-content: left;
+        }
+    
+        .days {
+            width: 150px;
+            font-size: 0.7rem;
+        }
+    
+        #city,
+        #temprature {
+            font-size: 1.5rem;
+        }
+    
+        #AllItems {
+            grid-template-columns: 33% 33% 33%;
+        }
+    
+        .middle h1 {
+            font-size: 1.5rem;
+        }
+    
+        .Imagefit {
+            width: 40%;
+            height: 70%;
+        }
+}
+@media screen and (max-width: 767px) {
+    #Dashboard {
+        flex-direction: column;
+        width: 90vw;
+        height: 100vh;
+    }
+    #SectionOne, #SectionTwo {
+        width: 100%;
+        
+    }
+    #weatherCurrent, #weatherFiveDays {
+        width: 100%;
+        height: 50%;
+        
+        margin-top: 1rem;
+        gap: 0.5rem;
+    }
+    #weatherCurrent{
+        flex-direction: column;
+    }
+    #weatherFiveDays{
+        overflow: scroll;
+        flex-direction: row;
+    }
+    .wegites {
+        width: 80%;
+        height: 10rem;
+        overflow: scroll;
+    }
+    .SerchBar {
+        position: absolute;
+        top: 0;
+        left: auto;
+        right: auto;
+        width: 60vw;
+        height: 50px;
+    
+    }
+    #weatherCurrent {
+        margin-top: 55px;
+    }
+    #cover{
+        height: 100vh;
+        width: 100vw;
+        justify-content: left;
+    }
+    .days{
+        /* width: 150px;
+        font-size: 0.7rem; */
+        flex-direction: column-reverse;
+    }
+    #city, #temprature {
+        font-size: 1.5rem;
+    }
+    #AllItems {
+        grid-template-columns: 50% 50%;
+        margin: 1rem;
+    }
+    .middle h1 {
+        font-size: 1.5rem;
+    }
+    .Imagefit {
+        width: 40%;
+        height: 70%;
+    }
+    #state {
+        font-size: 1.2rem;
+    }
+    .middle {
+        flex-direction: column;
+        align-items: center;
+        
+    }
+}

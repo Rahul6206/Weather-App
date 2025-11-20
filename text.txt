@@ -1,0 +1,253 @@
+function convertUnixTimestamp(timestamp) {
+    const date = new Date(timestamp * 1000);
+  
+    const year = date.getFullYear();
+    const month = String(date.getMonth() + 1).padStart(2, '0'); // Months are 0-indexed
+    const day = String(date.getDate()).padStart(2, '0');
+    const hours = String(date.getHours()).padStart(2, '0');
+    const minutes = String(date.getMinutes()).padStart(2, '0');
+    const seconds = String(date.getSeconds()).padStart(2, '0');
+  
+    return `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
+  }
+  
+  // Example usage:
+  const unixTimestamp = 1742146752; // Example timestamp
+  const humanDate = convertUnixTimestamp(unixTimestamp);
+  console.log(humanDate); // Output: 2023-03-15 00:00:00
+
+
+
+  My APi Key=39e0d655e7bef424d50d7f2d3d63a388
+
+  Current Weather APi=https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API key}
+
+  Five days APi=api.openweathermap.org/data/2.5/forecast?lat={lat}&lon={lon}&appid={API key}
+
+  GeoLocation Api=http://api.openweathermap.org/geo/1.0/direct?q={city name},{state code},{country code}&limit={limit}&appid={API key}
+
+
+
+
+  @media screen and (max-width: 1023px) {
+    #Dashboard {
+        width: 95vw;
+        height: 90vh;
+    }
+    
+    
+    #weatherCurrent {
+        height: 35%;
+    }
+    
+    .wegites {
+        width: 11rem;
+        height: 8rem;
+    }
+    
+    #searchbox {
+        font-size: 1.2rem;
+        padding: 1.2rem;
+    }
+    
+    #city, #temprature {
+        font-size: 2rem;
+    }
+    
+    #day, #state {
+        font-size: 1.3rem;
+    }
+    
+    #NotFound {
+        width: 60%;
+        height: 40%;
+    }
+    
+    #weatherFiveDays {
+        gap: 0.3rem;
+    }
+    
+    .days {
+        padding: 0.5rem;
+    }
+    
+    .AtmospherDeg h1 {
+        font-size: 1.5rem;
+    }
+    
+    #SerchBar {
+        padding: 1rem 0;
+    }
+    
+    .aline {
+        font-size: 1rem;
+    }
+}
+
+/* Mobile Layout (576px to 767px) */
+@media screen and (max-width: 767px) {
+    #Dashboard {
+        flex-direction: column;
+        height: auto;
+        min-height: 90vh;
+        width: 98vw;
+        padding: 5px;
+    }
+    .on{
+        display: block;
+    }
+    
+    #SectionOne, #SectionTwo {
+        width: 100%;
+    }
+    
+    #SectionOne {
+        height: auto;
+        margin-bottom: 1rem;
+    }
+    
+    #weatherCurrent {
+        margin-bottom: 1rem;
+        padding: 1rem 0;
+    }
+    
+    .Weather {
+        width: 95%;
+    }
+    
+    #weatherFiveDays {
+        gap: 0.5rem;
+    }
+    
+    .days {
+        padding: 0.4rem;
+    }
+    
+    #SerchBar {
+        width: 100%;
+        padding: 0.5rem 0;
+    }
+    
+    #searchbox {
+        width: 70%;
+    }
+    
+    #AllItems {
+        grid-template-columns: 100%;
+        gap: 0.5rem;
+        padding: 0.5rem;
+    }
+    
+    .wegites {
+        width: 90%;
+        height: 7rem;
+        margin: 0.3rem 0;
+    }
+    
+    #NotFound {
+        width: 90%;
+        height: 40%;
+    }
+    #cover{
+        background-image: none;
+        
+    }
+}
+
+/* Small Mobile Layout (< 576px) */
+@media screen and (max-width: 575px) {
+    #date {
+        flex-direction: column;
+        gap: 0.2rem;
+    }
+    
+    .Weather {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    #weatherCurrent {
+        height: auto;
+        padding: 1rem 0;
+    }
+    
+    #city, #temprature {
+        font-size: 1.8rem;
+    }
+    
+    #day, #state {
+        font-size: 1.2rem;
+    }
+    
+    .days {
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 0.8rem;
+    }
+    
+    .description {
+        text-align: center;
+    }
+    
+    #SerchBar {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    #searchbox {
+        width: 90%;
+        padding: 1rem;
+        font-size: 1rem;
+        height: auto;
+    }
+    
+    #btn {
+        margin-bottom: 0.5rem;
+        width: 50%;
+    }
+    
+    .wegites p {
+        font-size: 1rem;
+    }
+    
+    .Imagefit {
+        width: 25%;
+    }
+    
+    #NotFound {
+        width: 95%;
+        height: 40%;
+    }
+    
+    #NotFound h1 {
+        font-size: 1.2rem;
+    }
+    
+    #NotFound button {
+        padding: 0.6rem 1.5rem;
+    }
+    
+    #Ctrtime {
+        font-size: 0.8rem;
+        text-align: center;
+    }
+    
+    #weatherFiveDays {
+        margin-top: 1rem;
+    }
+    
+    .AtmospherDeg {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 0.3rem;
+    }
+    
+    .AtmospherDeg h1 {
+        font-size: 1.3rem;
+    }
+    
+    .aline h1 {
+        font-size: 1.3rem;
+    }
+}
